@@ -1,6 +1,0 @@
-details summary{cursor:pointer;font-weight:700;min-height:32px}
-h3{font-size:.95rem;margin:16px 0 4px}
-.lesson{display:flex;justify-content:space-between;gap:12px;align-items:center;min-height:48px;padding:10px 12px;margin-top:6px;border:1px solid var(--line);border-radius:10px;color:var(--text);text-decoration:none}
-.lesson small{white-space:nowrap}
-select,textarea{width:100%;min-height:48px;padding:10px;margin:6px 0;border:1px solid var(--line);border-radius:10px;font:inherit}
-.check{display:block;min-height:36px}.check input{width:auto;min-height:0;margin-right:8px}
